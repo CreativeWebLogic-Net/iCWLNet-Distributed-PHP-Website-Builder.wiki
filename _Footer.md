@@ -1,1 +1,1 @@
-[Powered By Bubble CMS Lite](http://bubblecms.biz/) | http://creativeweblogic.net/
+[Powered By Bubble CMS Lite](http://bubblecms.biz/) | [iCreative Web Logic Network](http://creativeweblogic.net)
